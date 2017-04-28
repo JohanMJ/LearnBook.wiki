@@ -61,11 +61,11 @@ Nenhuma.
 
 **3.1. Quais são as Classes que compõem o domínio da informação?**
 
-![](http://i.imgur.com/rgZ8OJt.png)ributos dessas classes?
+![](http://i.imgur.com/zTaxqF0.png)
 
 **3.2. Quais são os principais atributos dessas classes?**
 
-Na classe Curso os principais atributos são o tempo Estimado e sua lista de atividades. Na classe de Atividade seu principal atributo é sua descrição. Na classe Compra seu principal atributo está relacionado com o status da Compra. 
+Na classe Curso os principais atributos são o tempo Estimado, Avaliacao e sua lista de atividades. Na classe de Atividade seu principal atributo é sua descrição. Na classe Compra seu principal atributo está relacionado com o status da Compra. 
 
 **3.3. Quais são as associações entre essas classes?**
 
