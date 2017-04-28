@@ -1,2 +1,2 @@
 1. Diagrama de Classe
-![](http://i.imgur.com/rgZ8OJt.png)
+![](http://i.imgur.com/zTaxqF0.png)
